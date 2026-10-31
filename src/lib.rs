@@ -1,6 +1,8 @@
 use std::borrow::Cow;
 use std::sync::Arc;
 
+pub type Result<T> = ::core::result::Result<T, Error>;
+
 #[derive(Debug, Clone)]
 pub struct Error(Arc<dyn std::error::Error + Send + Sync + 'static>);
 
